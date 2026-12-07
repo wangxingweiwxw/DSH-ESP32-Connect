@@ -1,0 +1,9 @@
+{
+  "schemaVersion": 1,
+  "kind": "dsh-esp32-project",
+  "name": "S3 方形 AMOLED V2",
+  "boardProfile": "s3-amoled-v2",
+  "transport": "web-serial",
+  "baudRate": 115200,
+  "notes": "只载入本地项目方案，不自动连接或写入设备。"
+}

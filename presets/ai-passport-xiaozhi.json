@@ -1,0 +1,10 @@
+{
+  "schemaVersion": 1,
+  "kind": "dsh-esp32-project",
+  "name": "AI Passport 小智开发",
+  "boardProfile": "ai-passport",
+  "transport": "web-serial",
+  "baudRate": 115200,
+  "projectUrl": "https://github.com/FoloToy/folo-ai-passport-xiaozhi",
+  "notes": "小智固件开发参考与串口日志方案；不会自动安装固件或配网。"
+}

@@ -1,0 +1,9 @@
+{
+  "schemaVersion": 1,
+  "kind": "dsh-esp32-project",
+  "name": "AI Passport USB 日志",
+  "boardProfile": "ai-passport",
+  "transport": "web-serial",
+  "baudRate": 115200,
+  "notes": "只载入本地项目方案，不自动连接或写入设备。"
+}
