@@ -1,0 +1,3 @@
+- insert:
+    - id: esp32-connect
+      name: dsh-esp32-connect

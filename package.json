@@ -1,0 +1,11 @@
+{
+  "name": "dsh-esp32-connect", "version": "0.1.0", "type": "module",
+  "description": "DSH ESP32 串口日志与板型配置助手", "main": "./lib/index.js",
+  "repository": {"type": "git", "url": "git+https://github.com/wangxingweiwxw/DSH-ESP32-Connect.git"},
+  "homepage": "https://github.com/wangxingweiwxw/DSH-ESP32-Connect#readme",
+  "engines": {"node": ">=22.13"},
+  "exports": {".": "./lib/index.js", "./client": "./client/client.js", "./cordis.patch.yml": "./cordis.patch.yml", "./package.json": "./package.json"},
+  "files": ["lib", "client", "cordis.patch.yml", "README.md"],
+  "dsh": {"bundle": {"patch": "./cordis.patch.yml"}, "client": {"platform": "web", "inject": ["@deepseek-ai/dsh-client-ui-settings"]}},
+  "scripts": {"test": "node --test test/*.test.js", "preview": "node scripts/preview.mjs"}
+}
